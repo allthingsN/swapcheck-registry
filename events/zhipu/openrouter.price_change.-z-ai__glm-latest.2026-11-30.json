@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.-z-ai__glm-latest.2026-11-30",
+  "type": "price_change",
+  "provider": "zhipu",
+  "route": "openrouter",
+  "model": "~z-ai/glm-latest",
+  "effective": "2026-11-30",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.0699 to 0.0698, output 1.4 to 1.32 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-11-30",
+  "last_verified": "2026-11-30",
+  "origin": "openrouter"
+}
