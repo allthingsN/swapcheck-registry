@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.sao10k__l3.1-euryale-70b",
+  "type": "retirement",
+  "provider": "sao10k",
+  "route": "openrouter",
+  "model": "sao10k/l3.1-euryale-70b",
+  "effective": "2026-12-01",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-01",
+  "last_verified": "2026-12-01",
+  "origin": "openrouter"
+}
