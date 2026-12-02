@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.upstage__solar-mini4",
+  "type": "retirement",
+  "provider": "upstage",
+  "route": "openrouter",
+  "model": "upstage/solar-mini4",
+  "effective": "2026-12-03",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-02",
+  "last_verified": "2026-12-02",
+  "origin": "openrouter"
+}

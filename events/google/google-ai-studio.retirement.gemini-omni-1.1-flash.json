@@ -1,0 +1,17 @@
+{
+  "id": "google-ai-studio.retirement.gemini-omni-1.1-flash",
+  "type": "retirement",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "gemini-omni-1.1-flash",
+  "to": "gemini-omni-1.2-flash",
+  "effective": "2026-12-03",
+  "date_precision": "estimated",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-02",
+  "last_verified": "2026-12-02",
+  "origin": "litellm"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "openai-api.price_change.gpt-5.6-sol.2026-12-02",
+  "type": "price_change",
+  "provider": "openai",
+  "route": "openai-api",
+  "model": "gpt-5.6-sol",
+  "effective": "2026-12-02",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 4 to 5, output 20 to 30 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-02",
+  "last_verified": "2026-12-02",
+  "origin": "models-dev"
+}
