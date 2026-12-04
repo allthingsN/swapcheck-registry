@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.openai__gpt-oss-120b.2026-12-04",
+  "type": "price_change",
+  "provider": "openai",
+  "route": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "effective": "2026-12-04",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.15 to 0.03, output 0.6 to 0.187 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-04",
+  "last_verified": "2026-12-04",
+  "origin": "openrouter"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.canopylabs__orpheus-3b-0.1-ft",
+  "type": "retirement",
+  "provider": "together",
+  "route": "together-api",
+  "model": "canopylabs/orpheus-3b-0.1-ft",
+  "effective": "2026-12-01",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Removed from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-04",
+  "last_verified": "2026-12-04",
+  "origin": "together"
+}
