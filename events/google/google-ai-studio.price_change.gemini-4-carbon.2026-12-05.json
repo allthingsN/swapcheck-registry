@@ -1,0 +1,16 @@
+{
+  "id": "google-ai-studio.price_change.gemini-4-carbon.2026-12-05",
+  "type": "price_change",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "gemini-4-carbon",
+  "effective": "2026-12-05",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 2 to 4, output 10 to 20 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-05",
+  "last_verified": "2026-12-05",
+  "origin": "models-dev"
+}
