@@ -5,13 +5,26 @@
   "route": "google-ai-studio",
   "model": "gemini-2.5-flash-preview-tts",
   "to": "gemini-3.8-flash-tts",
-  "effective": "2026-11-17",
-  "date_precision": "earliest_possible",
-  "successor_basis": "provider_named",
-  "notes": "The provider also names: gemini-3.8-flash-lite-tts.",
-  "source": "https://aistudio.google.com/docs/deprecations",
-  "confidence": "high",
+  "effective": "2026-12-18",
+  "date_precision": "estimated",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "gemini"
+  "last_verified": "2026-12-05",
+  "origin": "litellm",
+  "history": [
+    {
+      "amended_at": "2026-12-05",
+      "previous": {
+        "effective": "2026-11-17",
+        "date_precision": "earliest_possible",
+        "successor_basis": "provider_named",
+        "source": "https://aistudio.google.com/docs/deprecations",
+        "confidence": "high",
+        "notes": "The provider also names: gemini-3.8-flash-lite-tts."
+      }
+    }
+  ]
 }
