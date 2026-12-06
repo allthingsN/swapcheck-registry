@@ -5,10 +5,20 @@
   "route": "google-ai-studio",
   "model": "gemini-4-carbon",
   "effective": "2026-11-10",
-  "date_precision": "exact",
-  "source": "https://aistudio.google.com/docs/deprecations",
-  "confidence": "high",
+  "date_precision": "estimated",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "gemini"
+  "last_verified": "2026-12-06",
+  "origin": "models-dev",
+  "history": [
+    {
+      "amended_at": "2026-12-06",
+      "previous": {
+        "date_precision": "exact",
+        "source": "https://aistudio.google.com/docs/deprecations",
+        "confidence": "high"
+      }
+    }
+  ]
 }

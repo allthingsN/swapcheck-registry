@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.google__gemini-4-carbon..batch.2026-12-06",
+  "type": "price_change",
+  "provider": "google",
+  "route": "openrouter",
+  "model": "google/gemini-4-carbon:batch",
+  "effective": "2026-12-06",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 1 to 2, output 5 to 10 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-06",
+  "last_verified": "2026-12-06",
+  "origin": "openrouter"
+}

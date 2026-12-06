@@ -5,13 +5,22 @@
   "route": "google-vertex",
   "model": "claude-opus-4-5",
   "to": "claude-opus-5-5",
-  "effective": "2026-11-24",
+  "effective": "2027-01-22",
   "date_precision": "estimated",
   "successor_basis": "inferred",
-  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "notes": "Date agreed by litellm and deprecations-info; not on the provider's own page. The successor is inferred.",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "litellm"
+  "last_verified": "2026-12-06",
+  "origin": "litellm",
+  "history": [
+    {
+      "amended_at": "2026-12-06",
+      "previous": {
+        "effective": "2026-11-24",
+        "notes": "Single secondary source (litellm); not on the provider's own page."
+      }
+    }
+  ]
 }
