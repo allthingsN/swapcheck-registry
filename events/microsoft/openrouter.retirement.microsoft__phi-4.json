@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.microsoft__phi-4",
+  "type": "retirement",
+  "provider": "microsoft",
+  "route": "openrouter",
+  "model": "microsoft/phi-4",
+  "effective": "2026-12-31",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-07",
+  "last_verified": "2026-12-07",
+  "origin": "openrouter"
+}

@@ -4,13 +4,28 @@
   "provider": "google",
   "route": "google-ai-studio",
   "model": "gemini-2.5-flash-native-audio-preview-12-2025",
-  "to": "gemini-3.8-live",
-  "effective": "2026-11-17",
-  "date_precision": "earliest_possible",
-  "successor_basis": "provider_named",
-  "source": "https://aistudio.google.com/docs/deprecations",
-  "confidence": "high",
+  "to": "gemini-4-live",
+  "effective": "2027-03-31",
+  "date_precision": "estimated",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "gemini"
+  "last_verified": "2026-12-07",
+  "origin": "litellm",
+  "history": [
+    {
+      "amended_at": "2026-12-07",
+      "previous": {
+        "to": "gemini-3.8-live",
+        "effective": "2026-11-17",
+        "date_precision": "earliest_possible",
+        "successor_basis": "provider_named",
+        "source": "https://aistudio.google.com/docs/deprecations",
+        "confidence": "high",
+        "notes": null
+      }
+    }
+  ]
 }
