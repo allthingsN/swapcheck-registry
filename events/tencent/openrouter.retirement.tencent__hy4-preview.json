@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.tencent__hy4-preview",
+  "type": "retirement",
+  "provider": "tencent",
+  "route": "openrouter",
+  "model": "tencent/hy4-preview",
+  "effective": "2026-12-09",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-08",
+  "last_verified": "2026-12-08",
+  "origin": "openrouter"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mistral-api.new_model.zai-glm-5-4",
+  "type": "new_model",
+  "provider": "zhipu",
+  "route": "mistral-api",
+  "model": "zai-glm-5-4",
+  "effective": "2026-11-23",
+  "date_precision": "estimated",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-08",
+  "last_verified": "2026-12-08",
+  "origin": "models-dev"
+}
