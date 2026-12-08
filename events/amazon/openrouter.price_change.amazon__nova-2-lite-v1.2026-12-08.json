@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.amazon__nova-2-lite-v1.2026-12-08",
+  "type": "price_change",
+  "provider": "amazon",
+  "route": "openrouter",
+  "model": "amazon/nova-2-lite-v1",
+  "effective": "2026-12-08",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.3 to 0.33, output 2.5 to 2.75 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-08",
+  "last_verified": "2026-12-08",
+  "origin": "openrouter"
+}
