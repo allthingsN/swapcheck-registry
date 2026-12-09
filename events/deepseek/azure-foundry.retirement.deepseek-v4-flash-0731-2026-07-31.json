@@ -4,13 +4,21 @@
   "provider": "deepseek",
   "route": "azure-foundry",
   "model": "DeepSeek-V4-Flash-0731-2026-07-31",
-  "effective": "2026-12-03",
+  "effective": "2027-03-06",
   "date_precision": "estimated",
   "successor_basis": "none",
   "notes": "Azure lifecycle stage: Preview.",
   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "azure"
+  "last_verified": "2026-12-09",
+  "origin": "azure",
+  "history": [
+    {
+      "amended_at": "2026-12-09",
+      "previous": {
+        "effective": "2026-12-03"
+      }
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "mistral-api.price_change.voxtral-small-latest.2026-12-09",
+  "type": "price_change",
+  "provider": "mistral",
+  "route": "mistral-api",
+  "model": "voxtral-small-latest",
+  "effective": "2026-12-09",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.1 to 0.1, output 0.4 to 0.3 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-09",
+  "last_verified": "2026-12-09",
+  "origin": "models-dev"
+}

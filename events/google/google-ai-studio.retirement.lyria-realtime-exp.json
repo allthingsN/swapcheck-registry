@@ -1,0 +1,16 @@
+{
+  "id": "google-ai-studio.retirement.lyria-realtime-exp",
+  "type": "retirement",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "lyria-realtime-exp",
+  "effective": "2026-12-15",
+  "date_precision": "estimated",
+  "successor_basis": "none",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-09",
+  "last_verified": "2026-12-09",
+  "origin": "litellm"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.sakana__sakana-namazu.2026-12-09",
+  "type": "price_change",
+  "provider": "sakana",
+  "route": "openrouter",
+  "model": "sakana/sakana-namazu",
+  "effective": "2026-12-09",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.95 to 1.9, output 4 to 6 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-09",
+  "last_verified": "2026-12-09",
+  "origin": "openrouter"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "groq-api.price_change.openai__gpt-oss-20b.2026-12-09",
+  "type": "price_change",
+  "provider": "openai",
+  "route": "groq-api",
+  "model": "openai/gpt-oss-20b",
+  "effective": "2026-12-09",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.075 to 0.17, output 0.3 to 0.36 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-09",
+  "last_verified": "2026-12-09",
+  "origin": "models-dev"
+}
