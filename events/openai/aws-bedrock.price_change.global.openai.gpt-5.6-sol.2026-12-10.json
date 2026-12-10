@@ -1,0 +1,16 @@
+{
+  "id": "aws-bedrock.price_change.global.openai.gpt-5.6-sol.2026-12-10",
+  "type": "price_change",
+  "provider": "openai",
+  "route": "aws-bedrock",
+  "model": "global.openai.gpt-5.6-sol",
+  "effective": "2026-12-10",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 4 to 5, output 20 to 30 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-10",
+  "last_verified": "2026-12-10",
+  "origin": "models-dev"
+}
