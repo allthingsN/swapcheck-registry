@@ -6,11 +6,24 @@
   "model": "gemini-2.5-flash-image",
   "to": "gemini-3.1-flash-lite-image",
   "effective": "2027-03-15",
-  "date_precision": "earliest_possible",
-  "successor_basis": "provider_named",
-  "source": "https://aistudio.google.com/docs/deprecations",
-  "confidence": "high",
+  "date_precision": "estimated",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "gemini"
+  "last_verified": "2026-12-11",
+  "origin": "litellm",
+  "history": [
+    {
+      "amended_at": "2026-12-11",
+      "previous": {
+        "date_precision": "earliest_possible",
+        "successor_basis": "provider_named",
+        "source": "https://aistudio.google.com/docs/deprecations",
+        "confidence": "high",
+        "notes": null
+      }
+    }
+  ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.nvidia__nemotron-3.5-lightning.2026-12-11",
+  "type": "price_change",
+  "provider": "nvidia",
+  "route": "openrouter",
+  "model": "nvidia/nemotron-3.5-lightning",
+  "effective": "2026-12-11",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.07 to 0.025, output 0.2 to 0.1 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-11",
+  "last_verified": "2026-12-11",
+  "origin": "openrouter"
+}

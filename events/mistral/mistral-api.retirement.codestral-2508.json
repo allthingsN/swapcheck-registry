@@ -1,0 +1,16 @@
+{
+  "id": "mistral-api.retirement.codestral-2508",
+  "type": "retirement",
+  "provider": "mistral",
+  "route": "mistral-api",
+  "model": "codestral-2508",
+  "effective": "2026-12-31",
+  "date_precision": "estimated",
+  "successor_basis": "none",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-11",
+  "last_verified": "2026-12-11",
+  "origin": "litellm"
+}

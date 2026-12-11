@@ -4,14 +4,24 @@
   "provider": "thinkingmachines",
   "route": "together-api",
   "model": "thinkingmachines/Inkling",
-  "to": "meta-models/Muse-Spark-Open-816B-A42B",
-  "effective": "2026-11-06",
+  "effective": "2026-12-09",
   "date_precision": "exact",
-  "successor_basis": "provider_named",
-  "notes": "Scheduled removal from serverless inference.",
+  "successor_basis": "none",
+  "notes": "Removed from serverless inference.",
   "source": "https://docs.together.ai/docs/deprecations",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "together"
+  "last_verified": "2026-12-11",
+  "origin": "together",
+  "history": [
+    {
+      "amended_at": "2026-12-11",
+      "previous": {
+        "to": "meta-models/Muse-Spark-Open-816B-A42B",
+        "effective": "2026-11-06",
+        "successor_basis": "provider_named",
+        "notes": "Scheduled removal from serverless inference."
+      }
+    }
+  ]
 }

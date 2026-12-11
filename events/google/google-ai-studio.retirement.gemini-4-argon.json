@@ -1,0 +1,17 @@
+{
+  "id": "google-ai-studio.retirement.gemini-4-argon",
+  "type": "retirement",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "gemini-4-argon",
+  "to": "gemini-4-carbon",
+  "effective": "2026-12-15",
+  "date_precision": "estimated",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-11",
+  "last_verified": "2026-12-11",
+  "origin": "litellm"
+}
