@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.capability_change.-openai__gpt-astra-latest.2026-12-12",
+  "type": "capability_change",
+  "provider": "openai",
+  "route": "openrouter",
+  "model": "~openai/gpt-astra-latest",
+  "effective": "2026-12-12",
+  "date_precision": "estimated",
+  "notes": "Capabilities changed from tools, structured_output, reasoning, vision, pdf to tools, structured_output, reasoning, vision, audio, pdf, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "origin": "openrouter"
+}

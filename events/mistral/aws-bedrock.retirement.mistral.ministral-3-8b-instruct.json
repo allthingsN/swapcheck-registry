@@ -1,0 +1,16 @@
+{
+  "id": "aws-bedrock.retirement.mistral.ministral-3-8b-instruct",
+  "type": "retirement",
+  "provider": "mistral",
+  "route": "aws-bedrock",
+  "model": "mistral.ministral-3-8b-instruct",
+  "effective": "2027-04-25",
+  "date_precision": "estimated",
+  "successor_basis": "none",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "origin": "litellm"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.openai__gpt-4o-2024-05-13",
+  "type": "retirement",
+  "provider": "openai",
+  "route": "openrouter",
+  "model": "openai/gpt-4o-2024-05-13",
+  "effective": "2027-01-13",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "origin": "openrouter"
+}

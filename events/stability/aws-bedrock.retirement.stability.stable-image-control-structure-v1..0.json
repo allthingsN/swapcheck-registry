@@ -1,0 +1,26 @@
+{
+  "id": "aws-bedrock.retirement.stability.stable-image-control-structure-v1..0",
+  "type": "retirement",
+  "provider": "stability",
+  "route": "aws-bedrock",
+  "model": "stability.stable-image-control-structure-v1:0",
+  "effective": "2027-05-09",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "region_schedule": [
+    {
+      "regions": [
+        "us-east-1",
+        "us-east-2",
+        "us-west-2"
+      ],
+      "effective": "2027-05-09"
+    }
+  ],
+  "notes": "Amazon Bedrock schedule; dates are specific to this route.",
+  "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+  "confidence": "high",
+  "first_seen": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "origin": "bedrock"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "aws-bedrock.retirement.us.stability.stable-image-search-recolor-v1..0",
+  "type": "retirement",
+  "provider": "stability",
+  "route": "aws-bedrock",
+  "model": "us.stability.stable-image-search-recolor-v1:0",
+  "effective": "2027-05-09",
+  "date_precision": "estimated",
+  "successor_basis": "none",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
+  "first_seen": "2026-12-12",
+  "last_verified": "2026-12-12",
+  "origin": "litellm"
+}
