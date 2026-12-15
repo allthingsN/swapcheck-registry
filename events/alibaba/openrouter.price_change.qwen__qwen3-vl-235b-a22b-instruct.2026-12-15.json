@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.qwen__qwen3-vl-235b-a22b-instruct.2026-12-15",
+  "type": "price_change",
+  "provider": "alibaba",
+  "route": "openrouter",
+  "model": "qwen/qwen3-vl-235b-a22b-instruct",
+  "effective": "2026-12-15",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.21 to 0.2, output 1.9 to 0.88 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-15",
+  "last_verified": "2026-12-15",
+  "origin": "openrouter"
+}

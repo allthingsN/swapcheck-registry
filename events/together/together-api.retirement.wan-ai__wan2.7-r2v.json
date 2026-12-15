@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.wan-ai__wan2.7-r2v",
+  "type": "retirement",
+  "provider": "together",
+  "route": "together-api",
+  "model": "Wan-AI/wan2.7-r2v",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-15",
+  "last_verified": "2026-12-15",
+  "origin": "together"
+}
