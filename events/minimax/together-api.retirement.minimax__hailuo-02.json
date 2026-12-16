@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.minimax__hailuo-02",
+  "type": "retirement",
+  "provider": "minimax",
+  "route": "together-api",
+  "model": "minimax/hailuo-02",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-16",
+  "last_verified": "2026-12-16",
+  "origin": "together"
+}
