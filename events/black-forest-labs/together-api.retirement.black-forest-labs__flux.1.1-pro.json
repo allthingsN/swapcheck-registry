@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.black-forest-labs__flux.1.1-pro",
+  "type": "retirement",
+  "provider": "black-forest-labs",
+  "route": "together-api",
+  "model": "black-forest-labs/FLUX.1.1-pro",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "origin": "together"
+}
