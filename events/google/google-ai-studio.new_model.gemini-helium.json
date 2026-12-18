@@ -1,0 +1,14 @@
+{
+  "id": "google-ai-studio.new_model.gemini-helium",
+  "type": "new_model",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "gemini-helium",
+  "effective": "2026-12-18",
+  "date_precision": "estimated",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-18",
+  "last_verified": "2026-12-18",
+  "origin": "models-dev"
+}

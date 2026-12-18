@@ -1,0 +1,14 @@
+{
+  "id": "mistral-api.new_model.mistral-5-flash",
+  "type": "new_model",
+  "provider": "mistral",
+  "route": "mistral-api",
+  "model": "mistral-5-flash",
+  "effective": "2026-12-17",
+  "date_precision": "estimated",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-18",
+  "last_verified": "2026-12-18",
+  "origin": "models-dev"
+}
