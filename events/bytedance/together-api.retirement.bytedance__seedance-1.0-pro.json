@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.bytedance__seedance-1.0-pro",
+  "type": "retirement",
+  "provider": "bytedance",
+  "route": "together-api",
+  "model": "ByteDance/Seedance-1.0-pro",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-19",
+  "last_verified": "2026-12-19",
+  "origin": "together"
+}
