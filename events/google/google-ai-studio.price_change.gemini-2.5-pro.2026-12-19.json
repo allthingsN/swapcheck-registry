@@ -1,0 +1,16 @@
+{
+  "id": "google-ai-studio.price_change.gemini-2.5-pro.2026-12-19",
+  "type": "price_change",
+  "provider": "google",
+  "route": "google-ai-studio",
+  "model": "gemini-2.5-pro",
+  "effective": "2026-12-19",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 1.25 to 1.5, output 10 to 7.5 USD per million tokens, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-19",
+  "last_verified": "2026-12-19",
+  "origin": "models-dev"
+}
