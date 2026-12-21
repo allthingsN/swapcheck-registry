@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.happyhorse__happyhorse-1.0-t2v",
+  "type": "retirement",
+  "provider": "together",
+  "route": "together-api",
+  "model": "HappyHorse/HappyHorse-1.0-T2V",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-21",
+  "last_verified": "2026-12-21",
+  "origin": "together"
+}
