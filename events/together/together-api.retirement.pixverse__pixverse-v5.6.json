@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.pixverse__pixverse-v5.6",
+  "type": "retirement",
+  "provider": "together",
+  "route": "together-api",
+  "model": "pixverse/pixverse-v5.6",
+  "effective": "2026-12-18",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-21",
+  "last_verified": "2026-12-21",
+  "origin": "together"
+}

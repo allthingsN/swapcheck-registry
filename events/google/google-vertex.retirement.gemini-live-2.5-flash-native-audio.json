@@ -5,12 +5,20 @@
   "route": "google-vertex",
   "model": "gemini-live-2.5-flash-native-audio",
   "to": "gemini-3.8-live",
-  "effective": "2026-12-13",
+  "effective": "2027-03-31",
   "date_precision": "earliest_possible",
   "successor_basis": "provider_named",
   "source": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "vertex"
+  "last_verified": "2026-12-21",
+  "origin": "vertex",
+  "history": [
+    {
+      "amended_at": "2026-12-21",
+      "previous": {
+        "effective": "2026-12-13"
+      }
+    }
+  ]
 }

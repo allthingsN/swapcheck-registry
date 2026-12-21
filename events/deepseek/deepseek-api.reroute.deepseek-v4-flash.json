@@ -9,10 +9,18 @@
   "date_precision": "exact",
   "billing": "replacement_rates",
   "successor_basis": "provider_named",
-  "notes": "Requests are served by DeepSeek-V4.1-Flash-1017; the provider calls this temporary compatibility routing.",
+  "notes": "Requests are served by DeepSeek-V4.1-Flash-1214; the provider calls this temporary compatibility routing.",
   "source": "https://api-docs.deepseek.com/quick_start/pricing",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "deepseek"
+  "last_verified": "2026-12-21",
+  "origin": "deepseek",
+  "history": [
+    {
+      "amended_at": "2026-12-21",
+      "previous": {
+        "notes": "Requests are served by DeepSeek-V4.1-Flash-1017; the provider calls this temporary compatibility routing."
+      }
+    }
+  ]
 }
