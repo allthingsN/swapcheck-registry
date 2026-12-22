@@ -1,0 +1,15 @@
+{
+  "id": "google-vertex.capability_change.gemini-3.1-flash-lite-image.2026-12-22",
+  "type": "capability_change",
+  "provider": "google",
+  "route": "google-vertex",
+  "model": "gemini-3.1-flash-lite-image",
+  "effective": "2026-12-22",
+  "date_precision": "estimated",
+  "notes": "Capabilities changed from tools, reasoning, vision, pdf to reasoning, vision, pdf, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2026-12-22",
+  "last_verified": "2026-12-22",
+  "origin": "models-dev"
+}
