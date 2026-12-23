@@ -4,13 +4,27 @@
   "provider": "openai",
   "route": "azure-foundry",
   "model": "gpt-realtime-2.1-mini-2026-07-07",
-  "effective": "2027-06-25",
+  "to": "gpt-live-1",
+  "effective": "2027-07-31",
   "date_precision": "estimated",
-  "successor_basis": "none",
-  "notes": "Azure lifecycle stage: GA.",
-  "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-  "confidence": "high",
+  "successor_basis": "inferred",
+  "notes": "Single secondary source (litellm); not on the provider's own page.",
+  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+  "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "azure"
+  "last_verified": "2026-12-23",
+  "origin": "litellm",
+  "history": [
+    {
+      "amended_at": "2026-12-23",
+      "previous": {
+        "to": null,
+        "effective": "2027-06-25",
+        "successor_basis": "none",
+        "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+        "confidence": "high",
+        "notes": "Azure lifecycle stage: GA."
+      }
+    }
+  ]
 }
