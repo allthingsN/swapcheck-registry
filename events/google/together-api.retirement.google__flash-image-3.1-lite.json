@@ -1,0 +1,16 @@
+{
+  "id": "together-api.retirement.google__flash-image-3.1-lite",
+  "type": "retirement",
+  "provider": "google",
+  "route": "together-api",
+  "model": "google/flash-image-3.1-lite",
+  "effective": "2027-01-04",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "notes": "Scheduled removal from serverless inference.",
+  "source": "https://docs.together.ai/docs/deprecations",
+  "confidence": "high",
+  "first_seen": "2026-12-23",
+  "last_verified": "2026-12-23",
+  "origin": "together"
+}
