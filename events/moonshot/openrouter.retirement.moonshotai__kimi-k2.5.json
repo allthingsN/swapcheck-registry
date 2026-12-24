@@ -4,12 +4,20 @@
   "provider": "moonshot",
   "route": "openrouter",
   "model": "moonshotai/kimi-k2.5",
-  "effective": "2026-11-18",
+  "effective": "2027-01-26",
   "date_precision": "exact",
   "successor_basis": "none",
   "source": "https://openrouter.ai/api/v1/models",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "openrouter"
+  "last_verified": "2026-12-24",
+  "origin": "openrouter",
+  "history": [
+    {
+      "amended_at": "2026-12-24",
+      "previous": {
+        "effective": "2026-11-18"
+      }
+    }
+  ]
 }
