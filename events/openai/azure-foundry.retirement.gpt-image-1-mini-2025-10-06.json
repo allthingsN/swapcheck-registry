@@ -4,13 +4,24 @@
   "provider": "openai",
   "route": "azure-foundry",
   "model": "gpt-image-1-mini-2025-10-06",
-  "effective": "2027-04-07",
+  "to": "gpt-image-2.6-flare",
+  "effective": "2027-03-01",
   "date_precision": "estimated",
-  "successor_basis": "none",
+  "successor_basis": "provider_named",
   "notes": "Azure lifecycle stage: GA.",
   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
   "confidence": "high",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "azure"
+  "last_verified": "2026-12-24",
+  "origin": "azure",
+  "history": [
+    {
+      "amended_at": "2026-12-24",
+      "previous": {
+        "to": null,
+        "effective": "2027-04-07",
+        "successor_basis": "none"
+      }
+    }
+  ]
 }
