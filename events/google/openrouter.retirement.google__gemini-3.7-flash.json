@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.google__gemini-3.7-flash",
+  "type": "retirement",
+  "provider": "google",
+  "route": "openrouter",
+  "model": "google/gemini-3.7-flash",
+  "effective": "2027-01-28",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-25",
+  "last_verified": "2026-12-25",
+  "origin": "openrouter"
+}
