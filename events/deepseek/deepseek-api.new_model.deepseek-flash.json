@@ -4,11 +4,19 @@
   "provider": "deepseek",
   "route": "deepseek-api",
   "model": "deepseek-flash",
-  "effective": "2026-10-17",
+  "effective": "2026-12-14",
   "date_precision": "estimated",
   "source": "https://models.dev/api.json",
   "confidence": "low",
   "first_seen": "2026-11-10",
-  "last_verified": "2026-11-10",
-  "origin": "models-dev"
+  "last_verified": "2026-12-25",
+  "origin": "models-dev",
+  "history": [
+    {
+      "amended_at": "2026-12-25",
+      "previous": {
+        "effective": "2026-10-17"
+      }
+    }
+  ]
 }

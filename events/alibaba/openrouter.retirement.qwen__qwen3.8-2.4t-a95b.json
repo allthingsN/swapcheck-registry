@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.qwen__qwen3.8-2.4t-a95b",
+  "type": "retirement",
+  "provider": "alibaba",
+  "route": "openrouter",
+  "model": "qwen/qwen3.8-2.4t-a95b",
+  "effective": "2027-01-19",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-25",
+  "last_verified": "2026-12-25",
+  "origin": "openrouter"
+}
