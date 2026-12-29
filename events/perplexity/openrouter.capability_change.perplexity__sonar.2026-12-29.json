@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.capability_change.perplexity__sonar.2026-12-29",
+  "type": "capability_change",
+  "provider": "perplexity",
+  "route": "openrouter",
+  "model": "perplexity/sonar",
+  "effective": "2026-12-29",
+  "date_precision": "estimated",
+  "notes": "Capabilities changed from vision to structured_output, vision, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2026-12-29",
+  "last_verified": "2026-12-29",
+  "origin": "openrouter"
+}
