@@ -1,0 +1,15 @@
+{
+  "id": "aws-bedrock.capability_change.in.anthropic.claude-opus-5.2027-01-01",
+  "type": "capability_change",
+  "provider": "anthropic",
+  "route": "aws-bedrock",
+  "model": "in.anthropic.claude-opus-5",
+  "effective": "2027-01-01",
+  "date_precision": "estimated",
+  "notes": "Capabilities changed from tools, reasoning, vision, pdf to tools, structured_output, reasoning, vision, pdf, observed in https://models.dev/api.json.",
+  "source": "https://models.dev/api.json",
+  "confidence": "low",
+  "first_seen": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "origin": "models-dev"
+}

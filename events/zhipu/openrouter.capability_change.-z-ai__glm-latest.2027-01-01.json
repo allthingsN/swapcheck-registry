@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.capability_change.-z-ai__glm-latest.2027-01-01",
+  "type": "capability_change",
+  "provider": "zhipu",
+  "route": "openrouter",
+  "model": "~z-ai/glm-latest",
+  "effective": "2027-01-01",
+  "date_precision": "estimated",
+  "notes": "Capabilities changed from tools, structured_output, reasoning to tools, structured_output, reasoning, vision, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "origin": "openrouter"
+}
