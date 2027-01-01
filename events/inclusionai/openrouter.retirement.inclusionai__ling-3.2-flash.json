@@ -1,0 +1,15 @@
+{
+  "id": "openrouter.retirement.inclusionai__ling-3.2-flash",
+  "type": "retirement",
+  "provider": "inclusionai",
+  "route": "openrouter",
+  "model": "inclusionai/ling-3.2-flash",
+  "effective": "2027-01-04",
+  "date_precision": "exact",
+  "successor_basis": "none",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "origin": "openrouter"
+}
