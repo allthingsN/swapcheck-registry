@@ -1,0 +1,16 @@
+{
+  "id": "openrouter.price_change.google__gemini-3.8-flash.2027-01-02",
+  "type": "price_change",
+  "provider": "google",
+  "route": "openrouter",
+  "model": "google/gemini-3.8-flash",
+  "effective": "2027-01-02",
+  "date_precision": "estimated",
+  "billing": "unknown",
+  "notes": "Input 0.825 to 1.65, output 4.125 to 8.25 USD per million tokens, observed in https://openrouter.ai/api/v1/models.",
+  "source": "https://openrouter.ai/api/v1/models",
+  "confidence": "high",
+  "first_seen": "2027-01-02",
+  "last_verified": "2027-01-02",
+  "origin": "openrouter"
+}
